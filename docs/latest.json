@@ -1,8 +1,8 @@
 {
-  "title": "菜瓜热点新闻 · 音色与 BGM 测试",
-  "description": "主播音色、人声期间 BGM 压低、新闻过场与结尾恢复测试。",
-  "published_at": "2026-12-11T00:30:00+08:00",
-  "duration_seconds": 26.858,
+  "title": "菜瓜热点新闻 · 12月10日国际与国内热点",
+  "description": "国际十条、国内十条，外加中央经济工作会议深入访谈。",
+  "published_at": "2026-12-11T02:05:15+08:00",
+  "duration_seconds": 656.072698,
   "audio_url": "https://879825362.github.io/caigua-podcast/latest.m4a",
   "player_url": "https://879825362.github.io/caigua-podcast/latest.html",
   "feed_url": "https://879825362.github.io/caigua-podcast/feed.xml"
