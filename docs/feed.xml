@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>菜瓜热点新闻</title>
     <link>https://879825362.github.io/caigua-podcast/latest.html</link>
     <description>每天十分钟，过一遍国际与国内热点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:50:49 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:28:15 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-podcast/cover.jpg" />
@@ -18,6 +18,8 @@
       <description>国际十条、国内十条，外加以色列新政府深入访谈。</description>
       <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-12-news-1211-2e7927d0.m4a" length="4502240" type="audio/mp4" />
       <itunes:duration>10:42</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-12-news-1211-2e7927d0.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-12-news-1211-2e7927d0.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
     <item>
       <title>菜瓜热点新闻 · 12月10日国际与国内热点</title>
@@ -26,6 +28,8 @@
       <description>国际十条、国内十条，外加中央经济工作会议深入访谈。</description>
       <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-11-news-1210-8e72b4e5.m4a" length="4570484" type="audio/mp4" />
       <itunes:duration>10:56</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-11-news-1210-8e72b4e5.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-11-news-1210-8e72b4e5.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
     <item>
       <title>菜瓜热点新闻 · 音色与 BGM 测试</title>
