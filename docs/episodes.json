@@ -15,7 +15,9 @@
     "audio_path": "audio/2026-12-11-news-1210-8e72b4e5.m4a",
     "file_size": 4570484,
     "duration_seconds": 656.072698,
-    "published_at": "2026-12-11T02:45:12+08:00"
+    "published_at": "2026-12-11T02:45:12+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-11-news-1210-8e72b4e5.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-11-news-1210-8e72b4e5.vtt"
   },
   {
     "id": "caigua-2026-12-12-news-1211",
@@ -24,6 +26,8 @@
     "audio_path": "audio/2026-12-12-news-1211-2e7927d0.m4a",
     "file_size": 4502240,
     "duration_seconds": 641.819728,
-    "published_at": "2026-12-12T05:50:35+08:00"
+    "published_at": "2026-12-12T05:50:35+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-12-news-1211-2e7927d0.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-12-news-1211-2e7927d0.vtt"
   }
 ]
