@@ -5,5 +5,7 @@
   "duration_seconds": 641.819728,
   "audio_url": "https://879825362.github.io/caigua-podcast/latest.m4a",
   "player_url": "https://879825362.github.io/caigua-podcast/latest.html",
-  "feed_url": "https://879825362.github.io/caigua-podcast/feed.xml"
+  "feed_url": "https://879825362.github.io/caigua-podcast/feed.xml",
+  "latest_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/latest.srt",
+  "latest_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/latest.vtt"
 }
