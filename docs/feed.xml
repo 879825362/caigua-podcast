@@ -5,12 +5,22 @@
     <link>https://879825362.github.io/caigua-podcast/latest.html</link>
     <description>每天十分钟，过一遍国际与国内热点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:30:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:33:14 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>菜瓜热点新闻 · 12月12日国际与国内热点</title>
+      <guid isPermaLink="false">caigua-2026-12-13-news-1212</guid>
+      <pubDate>Sun, 13 Dec 2026 05:32:52 +0800</pubDate>
+      <description>国际十条、国内十条，以及当天重点访谈。</description>
+      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-13-news-1212-e81686d9.m4a" length="4391532" type="audio/mp4" />
+      <itunes:duration>10:27</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>菜瓜热点新闻 · 12月11日国际与国内热点</title>
       <guid isPermaLink="false">caigua-2026-12-12-news-1211</guid>
