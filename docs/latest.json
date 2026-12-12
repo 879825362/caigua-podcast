@@ -1,11 +1,13 @@
 {
-  "title": "菜瓜热点新闻 · 12月11日国际与国内热点",
-  "description": "国际十条、国内十条，外加以色列新政府深入访谈。",
-  "published_at": "2026-12-12T05:50:35+08:00",
-  "duration_seconds": 641.819728,
+  "title": "菜瓜热点新闻 · 12月12日国际与国内热点",
+  "description": "国际十条、国内十条，以及当天重点访谈。",
+  "published_at": "2026-12-13T05:32:52.492381+08:00",
+  "duration_seconds": 627.273787,
   "audio_url": "https://879825362.github.io/caigua-podcast/latest.m4a",
   "player_url": "https://879825362.github.io/caigua-podcast/latest.html",
   "feed_url": "https://879825362.github.io/caigua-podcast/feed.xml",
   "latest_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/latest.srt",
-  "latest_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/latest.vtt"
+  "latest_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/latest.vtt",
+  "episode_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.srt",
+  "episode_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.vtt"
 }
