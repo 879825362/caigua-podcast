@@ -1,16 +1,16 @@
 {
-  "title": "菜瓜热点新闻 · 12月13日国际与国内热点",
+  "title": "菜瓜热点新闻 · 12月14日国际与国内热点",
   "description": "国际十条、国内十条，以及当天重点访谈。",
-  "published_at": "2026-12-14T08:25:17.859568+08:00",
-  "duration_seconds": 624.123583,
-  "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69/2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69.m4a",
+  "published_at": "2026-12-15T05:34:38.646755+08:00",
+  "duration_seconds": 636.827528,
+  "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-15-news-1214-4cf35ded/2026-12-15-news-1214-4cf35ded.m4a",
   "audio_storage": "github_release",
-  "release_tag": "episode-2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69",
-  "release_asset": "2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69.m4a",
+  "release_tag": "episode-2026-12-15-news-1214-4cf35ded",
+  "release_asset": "2026-12-15-news-1214-4cf35ded.m4a",
   "player_url": "https://879825362.github.io/caigua-podcast/latest.html",
   "feed_url": "https://879825362.github.io/caigua-podcast/feed.xml",
   "latest_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/latest.srt",
-  "episode_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-14-news-1213-e3fa6d69.srt",
   "latest_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/latest.vtt",
-  "episode_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-14-news-1213-e3fa6d69.vtt"
+  "episode_subtitle_srt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-15-news-1214-4cf35ded.srt",
+  "episode_subtitle_vtt_url": "https://879825362.github.io/caigua-podcast/subtitles/2026-12-15-news-1214-4cf35ded.vtt"
 }
