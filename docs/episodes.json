@@ -40,5 +40,16 @@
     "file_size": 4391532,
     "duration_seconds": 627.273787,
     "published_at": "2026-12-13T05:32:52.492381+08:00"
+  },
+  {
+    "id": "caigua-2026-12-14-news-1213",
+    "title": "菜瓜热点新闻 · 12月13日国际与国内热点",
+    "description": "国际十条、国内十条，以及当天重点访谈。",
+    "audio_path": "audio/2026-12-14-news-1213-e3fa6d69.m4a",
+    "subtitle_srt_path": "subtitles/2026-12-14-news-1213-e3fa6d69.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-14-news-1213-e3fa6d69.vtt",
+    "file_size": 4359467,
+    "duration_seconds": 624.123583,
+    "published_at": "2026-12-14T08:25:17.859568+08:00"
   }
 ]
