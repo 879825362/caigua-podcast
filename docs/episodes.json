@@ -62,5 +62,21 @@
     "release_tag": "episode-2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69",
     "release_asset": "2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69.m4a",
     "release_id": 481333759
+  },
+  {
+    "id": "caigua-2026-12-15-news-1214",
+    "title": "菜瓜热点新闻 · 12月14日国际与国内热点",
+    "description": "国际十条、国内十条，以及当天重点访谈。",
+    "audio_path": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-15-news-1214-4cf35ded/2026-12-15-news-1214-4cf35ded.m4a",
+    "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-15-news-1214-4cf35ded/2026-12-15-news-1214-4cf35ded.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-15-news-1214-4cf35ded",
+    "release_asset": "2026-12-15-news-1214-4cf35ded.m4a",
+    "release_id": 482329576,
+    "subtitle_srt_path": "subtitles/2026-12-15-news-1214-4cf35ded.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-15-news-1214-4cf35ded.vtt",
+    "file_size": 4455558,
+    "duration_seconds": 636.827528,
+    "published_at": "2026-12-15T05:34:38.646755+08:00"
   }
 ]
