@@ -5,7 +5,7 @@
     <link>https://879825362.github.io/caigua-podcast/latest.html</link>
     <description>每天十分钟，过一遍国际与国内热点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:25:39 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:54:12 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-podcast/cover.jpg" />
@@ -16,7 +16,7 @@
       <guid isPermaLink="false">caigua-2026-12-14-news-1213</guid>
       <pubDate>Mon, 14 Dec 2026 08:25:17 +0800</pubDate>
       <description>国际十条、国内十条，以及当天重点访谈。</description>
-      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-14-news-1213-e3fa6d69.m4a" length="4359467" type="audio/mp4" />
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69/2026-12-14-caigua-2026-12-14-news-1213-e3fa6d69.m4a" length="4359467" type="audio/mp4" />
       <itunes:duration>10:24</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-14-news-1213-e3fa6d69.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-14-news-1213-e3fa6d69.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
@@ -26,7 +26,7 @@
       <guid isPermaLink="false">caigua-2026-12-13-news-1212</guid>
       <pubDate>Sun, 13 Dec 2026 05:32:52 +0800</pubDate>
       <description>国际十条、国内十条，以及当天重点访谈。</description>
-      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-13-news-1212-e81686d9.m4a" length="4391532" type="audio/mp4" />
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-13-caigua-2026-12-13-news-1212-e81686d9/2026-12-13-caigua-2026-12-13-news-1212-e81686d9.m4a" length="4391532" type="audio/mp4" />
       <itunes:duration>10:27</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-13-news-1212-e81686d9.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
@@ -36,7 +36,7 @@
       <guid isPermaLink="false">caigua-2026-12-12-news-1211</guid>
       <pubDate>Sat, 12 Dec 2026 05:50:35 +0800</pubDate>
       <description>国际十条、国内十条，外加以色列新政府深入访谈。</description>
-      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-12-news-1211-2e7927d0.m4a" length="4502240" type="audio/mp4" />
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-12-caigua-2026-12-12-news-1211-2e7927d0/2026-12-12-caigua-2026-12-12-news-1211-2e7927d0.m4a" length="4502240" type="audio/mp4" />
       <itunes:duration>10:42</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-12-news-1211-2e7927d0.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-12-news-1211-2e7927d0.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
@@ -46,7 +46,7 @@
       <guid isPermaLink="false">caigua-2026-12-11-news-1210</guid>
       <pubDate>Fri, 11 Dec 2026 02:45:12 +0800</pubDate>
       <description>国际十条、国内十条，外加中央经济工作会议深入访谈。</description>
-      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-11-news-1210-8e72b4e5.m4a" length="4570484" type="audio/mp4" />
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-11-caigua-2026-12-11-news-1210-8e72b4e5/2026-12-11-caigua-2026-12-11-news-1210-8e72b4e5.m4a" length="4570484" type="audio/mp4" />
       <itunes:duration>10:56</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-11-news-1210-8e72b4e5.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2026-12-11-news-1210-8e72b4e5.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
@@ -56,7 +56,7 @@
       <guid isPermaLink="false">caigua-2026-12-11-voice-bgm-test</guid>
       <pubDate>Fri, 11 Dec 2026 00:30:00 +0800</pubDate>
       <description>主播音色、人声期间 BGM 压低、新闻过场与结尾恢复测试。</description>
-      <enclosure url="https://879825362.github.io/caigua-podcast/audio/2026-12-11-voice-bgm-test-4df8e00d.m4a" length="193104" type="audio/mp4" />
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-11-caigua-2026-12-11-voice-bgm-test-4df8e00d/2026-12-11-caigua-2026-12-11-voice-bgm-test-4df8e00d.m4a" length="193104" type="audio/mp4" />
       <itunes:duration>0:27</itunes:duration>
     </item>
   </channel>
