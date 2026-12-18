@@ -142,5 +142,21 @@
     "file_size": 4869162,
     "duration_seconds": 707.124853,
     "published_at": "2026-12-18T05:50:49.451857+08:00"
+  },
+  {
+    "id": "caigua-2026-12-19-news-1219",
+    "title": "菜瓜热点新闻 · 12月19日国际与国内热点",
+    "description": "国际十条、国内十条，以及当天重点访谈。",
+    "audio_path": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-19-news-1219-abe8b02a/2026-12-19-news-1219-abe8b02a.m4a",
+    "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-19-news-1219-abe8b02a/2026-12-19-news-1219-abe8b02a.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-19-news-1219-abe8b02a",
+    "release_asset": "2026-12-19-news-1219-abe8b02a.m4a",
+    "release_id": 488520377,
+    "subtitle_srt_path": "subtitles/2026-12-19-news-1219-abe8b02a.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-19-news-1219-abe8b02a.vtt",
+    "file_size": 5343590,
+    "duration_seconds": 774.698005,
+    "published_at": "2026-12-19T05:55:22.067168+08:00"
   }
 ]
