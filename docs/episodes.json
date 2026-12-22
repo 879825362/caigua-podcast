@@ -195,16 +195,16 @@
     "id": "caigua-2026-12-22-news-1222",
     "title": "菜瓜热点新闻 · 12月22日国际与国内热点",
     "description": "国际十条、国内十条，以及当天重点访谈。",
-    "audio_path": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-22-news-1222-135436b7/2026-12-22-news-1222-135436b7.m4a",
-    "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-22-news-1222-135436b7/2026-12-22-news-1222-135436b7.m4a",
+    "audio_path": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-22-news-1222-f39ebed5/2026-12-22-news-1222-f39ebed5.m4a",
+    "audio_url": "https://github.com/879825362/caigua-podcast/releases/download/episode-2026-12-22-news-1222-f39ebed5/2026-12-22-news-1222-f39ebed5.m4a",
     "audio_storage": "github_release",
-    "release_tag": "episode-2026-12-22-news-1222-135436b7",
-    "release_asset": "2026-12-22-news-1222-135436b7.m4a",
-    "release_id": 491900870,
-    "subtitle_srt_path": "subtitles/2026-12-22-news-1222-135436b7.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-22-news-1222-135436b7.vtt",
-    "file_size": 4852161,
-    "duration_seconds": 718.12585,
-    "published_at": "2026-12-22T05:43:15.285122+08:00"
+    "release_tag": "episode-2026-12-22-news-1222-f39ebed5",
+    "release_asset": "2026-12-22-news-1222-f39ebed5.m4a",
+    "release_id": 492144788,
+    "subtitle_srt_path": "subtitles/2026-12-22-news-1222-f39ebed5.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-22-news-1222-f39ebed5.vtt",
+    "file_size": 4952127,
+    "duration_seconds": 721.202494,
+    "published_at": "2026-12-22T10:14:36.799869+08:00"
   }
 ]
