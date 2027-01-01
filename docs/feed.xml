@@ -5,12 +5,22 @@
     <link>https://879825362.github.io/caigua-podcast/latest.html</link>
     <description>每天十分钟，过一遍国际与国内热点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:06:32 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:35:41 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>菜瓜热点新闻 · 1月2日国际与国内热点</title>
+      <guid isPermaLink="false">caigua-2027-01-02-news-0102</guid>
+      <pubDate>Sat, 02 Jan 2027 05:35:22 +0800</pubDate>
+      <description>国际十条、国内十条，以及当天重点访谈。</description>
+      <enclosure url="https://github.com/879825362/caigua-podcast/releases/download/episode-2027-01-02-news-0102-11bc5d43/2027-01-02-news-0102-11bc5d43.m4a" length="4589911" type="audio/mp4" />
+      <itunes:duration>11:11</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2027-01-02-news-0102-11bc5d43.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-podcast/subtitles/2027-01-02-news-0102-11bc5d43.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>菜瓜热点新闻 · 1月1日国际与国内热点</title>
       <guid isPermaLink="false">caigua-2027-01-01-news-0101</guid>
